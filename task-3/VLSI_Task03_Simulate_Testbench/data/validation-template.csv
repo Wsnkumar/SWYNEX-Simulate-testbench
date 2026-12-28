@@ -1,0 +1,6 @@
+case_id,test_type,reset,enable,input_a,input_b,expected_result,observed_result,status,evidence
+NORMAL,Normal,0,1,1,1,1,,,
+RESET,Reset,1,1,1,1,0,,,
+DISABLED,Disabled,0,0,1,1,0,,,
+MISSING,Missing input,0,1,,1,,,,Reject blank
+INVALID,Constraint violation,0,2,1,1,,,,Reject non-binary

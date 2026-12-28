@@ -1,0 +1,17 @@
+case_id,expected_result,observed_result,status,notes
+TC01,0,0,PASS,Valid input
+TC02,0,0,PASS,Valid input
+TC03,0,0,PASS,Valid input
+TC04,0,0,PASS,Valid input
+TC05,0,0,PASS,Valid input
+TC06,0,0,PASS,Valid input
+TC07,0,0,PASS,Valid input
+TC08,1,1,PASS,Valid input
+TC09,0,0,PASS,Valid input
+TC10,0,0,PASS,Valid input
+TC11,0,0,PASS,Valid input
+TC12,0,0,PASS,Valid input
+TC13,0,0,PASS,Valid input
+TC14,0,0,PASS,Valid input
+TC15,0,0,PASS,Valid input
+TC16,0,0,PASS,Valid input

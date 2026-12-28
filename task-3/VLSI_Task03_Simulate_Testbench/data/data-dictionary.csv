@@ -1,0 +1,7 @@
+field_name,type,allowed_values,description
+case_id,string,TC01-TC16,Test identifier
+reset,1-bit,0 or 1,Active-high reset
+enable,1-bit,0 or 1,Enable signal
+input_a,1-bit,0 or 1,First data input
+input_b,1-bit,0 or 1,Second data input
+expected_output,1-bit,0 or 1,Expected Boolean output

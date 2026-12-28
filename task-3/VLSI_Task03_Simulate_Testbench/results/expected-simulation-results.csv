@@ -1,0 +1,17 @@
+case_id,reset,enable,input_a,input_b,expected_output,reference_observed_output,reference_status
+TC01,0,0,0,0,0,0,PASS when simulated
+TC02,0,0,0,1,0,0,PASS when simulated
+TC03,0,0,1,0,0,0,PASS when simulated
+TC04,0,0,1,1,0,0,PASS when simulated
+TC05,0,1,0,0,0,0,PASS when simulated
+TC06,0,1,0,1,0,0,PASS when simulated
+TC07,0,1,1,0,0,0,PASS when simulated
+TC08,0,1,1,1,1,1,PASS when simulated
+TC09,1,0,0,0,0,0,PASS when simulated
+TC10,1,0,0,1,0,0,PASS when simulated
+TC11,1,0,1,0,0,0,PASS when simulated
+TC12,1,0,1,1,0,0,PASS when simulated
+TC13,1,1,0,0,0,0,PASS when simulated
+TC14,1,1,0,1,0,0,PASS when simulated
+TC15,1,1,1,0,0,0,PASS when simulated
+TC16,1,1,1,1,0,0,PASS when simulated
